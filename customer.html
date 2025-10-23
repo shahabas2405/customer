@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                margin: 0;
+                padding: 0;
+                display:flex;
+                justify-content: center;
+                background-color:bisque;
+            }
+            .button button{
+                width: 80%;
+            }
+            .Name{
+               background:white;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="Name" style="border: 1px solid white; width: 300px; height:500px; align-items: center;">
+        <h2 align="center">Customer Registration</h2>
+        <form>
+            <label for="cname">Customer Name:</label><br>
+              <input type="text" id="cname" name="cname" size="35"><br><br>
+              <label for="Password"> Password:</label><br>
+            <input type="text" id="Password" name="Password" size="35"><br><br>
+            <label for="Gender">Gender:</label><br>
+            <label for="male">male:</label>
+            <input type="checkbox" id="male">
+            <label for="Female">Female:</label>
+            <input type="checkbox" id="Female"><br><br>
+            <label for="Address">Address:</label><br>
+            <textarea rows="5" cols="35"></textarea><br><br>
+             <label for="telephone no">Telephone No:</label><br>
+            <input type="text" id="telephone no" name="telephone no" size="35"><br><br>
+            <label for="hobbies">hobbies:</label><br>
+            <select name="hobbies" id="hobbies" size="1">
+             <option value="reading" >reading</option>
+             <option value="listening music">Listening Music</option>
+             <option value="playing games">Playing Games</option>
+            </select><br><br>
+            <div style="border:1px;" class="button"  align="center">
+            <button align="center" style="background-color: blue;">Submit</button>
+            </div>
+        </form>
+        </div>
+    </body>
+</html>
